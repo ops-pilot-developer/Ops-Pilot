@@ -1,0 +1,21 @@
+{
+  "name": "ops-pilot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI-Powered Field Workforce Management Platform",
+  "license": "UNLICENSED",
+  "packageManager": "pnpm@11.20.0",
+  "engines": {
+    "node": ">=24.0.0",
+    "pnpm": ">=11.20.0"
+  },
+  "scripts": {},
+  "keywords": [
+    "opspilot",
+    "saas",
+    "field-service",
+    "nestjs",
+    "nextjs",
+    "typescript"
+  ]
+}
