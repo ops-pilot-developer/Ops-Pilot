@@ -1,3 +1,7 @@
+"use client";
+
+import Link from "next/link";
+
 export default function Header() {
   return (
     <header className="flex h-16 items-center justify-between border-b bg-white px-6">
@@ -6,13 +10,19 @@ export default function Header() {
       </h1>
 
       <div className="flex items-center gap-4">
-        <button className="rounded-md border px-3 py-2">
+        <button
+          type="button"
+          className="rounded-md border px-3 py-2"
+        >
           Notifications
         </button>
 
-        <button className="rounded-md bg-blue-600 px-4 py-2 text-white">
+        <Link
+          href="/admin"
+          className="rounded-md bg-blue-600 px-4 py-2 text-white transition hover:bg-blue-700"
+        >
           Admin
-        </button>
+        </Link>
       </div>
     </header>
   );
