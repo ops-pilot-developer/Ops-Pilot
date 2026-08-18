@@ -14,7 +14,7 @@ const menuItems = [
 ];
 
 const adminItems = [
-  { label: "Attendance", href: "/attendance" },
+  { label: "Attendance", href: "/admin/attendance" },
   { label: "Admin", href: "/admin" },
 ];
 
@@ -25,6 +25,7 @@ export default function Sidebar() {
     <aside className="flex w-64 flex-col border-r border-slate-800 bg-slate-950 text-white">
       <div className="border-b border-slate-800 px-6 py-6">
         <h2 className="text-2xl font-bold tracking-tight">OpsPilot</h2>
+
         <p className="mt-1 text-xs text-slate-400">
           Operations Management
         </p>
